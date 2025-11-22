@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+</head>
+<body>
+    <link rel="stylesheet" href="style.css">
+    <div class="container">
+        <div class="box">
+        <input type="text" name="" id="visor">
+        <div class="container2">
+        <button id="*" onclick="insert('*')">×</button>
+        <button id="/" onclick="insert('/')">÷</button>
+        <button id="-" onclick="insert('-')">-</button>    
+        <button id="+" onclick="insert('+')">+</button>
+        <button id="mod" onclick="insert('%')">%</button>
+        <div class="numeros2">
+        <button id="pi" onclick="insert('3.14159265359')">π</button>
+        <button id="0" onclick="insert('0')">0</button>
+        <button id="1" onclick="insert('1')">1</button>
+        <button id="2" onclick="insert('2')">2</button>
+        <button id="3" onclick="insert('3')">3</button>
+        <div class="numeros3">
+        <button id="e" onclick="insert('2.71828182846')">e</button>            
+        <button id="4" onclick="insert('4')">4</button>
+        <button id="5" onclick="insert('5')">5</button>
+        <button id="6" onclick="insert('6')">6</button>
+        <button id="7" onclick="insert('7')">7</button>
+        </div>
+        <div class="container3">
+        <button id="(" onclick="insert('(')">(</button>
+        <button id=")" onclick="insert(')')">)</button>        
+        <button id="8" onclick="insert('8')">8</button>
+        <button id="9" onclick="insert('9')">9</button>
+        <button id="." onclick="insert('.')">.</button>
+        </div>
+        </div>
+        <div class="exe">
+        <button id="clear" onclick="limpa()">Clear</button>
+        <button id="calculate" onclick="calcular()">EXE</button>
+        </div>
+        </div>
+        </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
